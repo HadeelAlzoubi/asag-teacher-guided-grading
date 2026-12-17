@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/prepared/
+data/raw/
+model_runs/
+emb_cache/
+*.pt
+*.bin
+*.safetensors
+llm_cache.jsonl
+vllm.log

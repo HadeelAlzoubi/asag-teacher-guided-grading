@@ -1,0 +1,72 @@
+[
+ {
+  "name": "test_q=score1",
+  "test": [
+   "score1"
+  ],
+  "val": [
+   "score2"
+  ],
+  "train": [
+   "score3",
+   "score4",
+   "score5"
+  ]
+ },
+ {
+  "name": "test_q=score2",
+  "test": [
+   "score2"
+  ],
+  "val": [
+   "score3"
+  ],
+  "train": [
+   "score1",
+   "score4",
+   "score5"
+  ]
+ },
+ {
+  "name": "test_q=score3",
+  "test": [
+   "score3"
+  ],
+  "val": [
+   "score4"
+  ],
+  "train": [
+   "score1",
+   "score2",
+   "score5"
+  ]
+ },
+ {
+  "name": "test_q=score4",
+  "test": [
+   "score4"
+  ],
+  "val": [
+   "score5"
+  ],
+  "train": [
+   "score1",
+   "score2",
+   "score3"
+  ]
+ },
+ {
+  "name": "test_q=score5",
+  "test": [
+   "score5"
+  ],
+  "val": [
+   "score1"
+  ],
+  "train": [
+   "score2",
+   "score3",
+   "score4"
+  ]
+ }
+]

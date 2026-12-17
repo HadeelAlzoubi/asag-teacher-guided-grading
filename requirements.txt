@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.2
+transformers>=4.44
+sentencepiece
+openai>=1.40          # LLM baselines only (client for the vLLM server)
+pytest                # tests only
+# vllm                # LLM baselines only, installed on the GPU machine: pip install vllm
