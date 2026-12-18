@@ -61,6 +61,8 @@ python train_model.py $A --backbone $E5 $X --no-xattn       --name abl2_noxattn
 python train_model.py $A --backbone $E5 $X --no-fuse-query  --name abl2_oldEq10
 python train_model.py $A --backbone $E5 $X --no-ema         --name abl2_noema
 python train_model.py $A --backbone xlm-roberta-large $X    --name abl2_xlmr
+python train_model.py $A --backbone aubmindlab/bert-large-arabertv02 $X --name abl2_arabert
+python train_model.py $A --backbone UBC-NLP/MARBERTv2 $X --n-trainable 4 --name abl2_marbert   # base model, 12 layers
 
 # 6. Number of teacher-graded answers, K = 1, 3, 5, 10 (AR-ASAG, seed 0) --------------------------------
 for K in 1 3 5 10; do
